@@ -72,3 +72,5 @@ Cheem nodded.
 On the way, they ran into Teethefox again.
 
 "Hey guys. There's another new person in General Chat. He goes by Doctor."
+
+#### [Previous](Chapter3) | [Next](Chapter5)
