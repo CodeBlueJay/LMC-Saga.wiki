@@ -1,3 +1,4 @@
 # Table of Contents
+### [Home](Home)
 ### [Chapter 1](Chapter1)
 ### [Chapter 2](Chapter2)
