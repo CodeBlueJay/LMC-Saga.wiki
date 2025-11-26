@@ -77,3 +77,5 @@ But only for a moment.
 Because Lieand and CodeBlueJay glanced at each other and thought the same thing:
 
 *"We are lowkey cooked gang."*
+
+#### [Previous](Chapter2) | [Next](Chapter4)
