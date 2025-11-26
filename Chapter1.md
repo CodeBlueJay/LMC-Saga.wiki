@@ -66,3 +66,5 @@ Lieand rolled his eyes.
 Lieand turned around and left the room. He turned left, planning to go to the Meme room and see if anyone was there. But as he was walking, he noticed a door. There was another room there, one that he was pretty sure he hadn't created. There was no name, so he couldn't see who created it in the audit log. The strange thing was that he couldn't enter it. Being the owner, he was always about to access any room he wanted. Being locked out of one was new.
 
 And then, as he reached for the lock to try and modify some access permissions, the door disappeared.
+
+#### [Next](Chapter2)
