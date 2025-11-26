@@ -46,3 +46,5 @@ He remained cautious.
 The stranger stood up.
 
 "Hello, I've just joined the castle. My name is Monkey C."
+
+#### [Previous](Chapter1) | [Next](Chapter3)
