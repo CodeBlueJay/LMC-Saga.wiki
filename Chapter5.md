@@ -108,4 +108,4 @@ CodeBlueJay looked at him and understood. He nodded.
 
 Lieand looked back at Cheem and started our the door. Cheem immediately got up and followed.
 
-#### [Previous](Chapter4)
+#### [Previous](Chapter4) | [Next](Chapter6)
