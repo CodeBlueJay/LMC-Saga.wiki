@@ -90,3 +90,5 @@ Cheem stepped forward.
 Lieand looked around. 
 
 Suddenly, he realized that Doctor was not in the room with them anymore.
+
+#### [Previous](Chapter5) | [Next](Chapter7)
