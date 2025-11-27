@@ -9,3 +9,7 @@ Table of Contents:
 ##### [LMC Saga Numero 4](Chapter4)
 ##### [LMC Saga Numero 5](Chapter5)
 ##### [LMC Saga Numero 6](Chapter6)
+##### [LMC Saga Numero 7](Chapter7)
+##### [LMC Saga Numero 8](Chapter8)
+##### [LMC Saga Numero 9](Chapter9)
+##### [LMC Saga Numero 10](Chapter10)
