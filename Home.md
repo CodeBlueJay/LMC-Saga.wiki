@@ -8,3 +8,4 @@ Table of Contents:
 ##### [LMC Saga Numero 3](Chapter3)
 ##### [LMC Saga Numero 4](Chapter4)
 ##### [LMC Saga Numero 5](Chapter5)
+##### [LMC Saga Numero 6](Chapter6)
