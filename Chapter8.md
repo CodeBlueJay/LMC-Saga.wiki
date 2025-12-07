@@ -58,4 +58,4 @@ Before CodeBlueJay or Lieand could react, Cheem sent a single command:
 
 With Monkey C locked out of the castle, he could not ragebait them anymore... or so they thought.
 
-#### [Previous](Chapter7) | [Next](Chapter93)
+#### [Previous](Chapter7) | [Next](Chapter9)
