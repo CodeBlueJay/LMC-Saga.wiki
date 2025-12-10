@@ -10,7 +10,7 @@ Kronoz adds a new entry into the Krono Screenshot Chain. Monkey C joins the cast
 ##### [LMC Saga Numero 3](Chapter3)
 Monkey C ragebaits new members. Teethefox joins the castle. Monkey C attempts to ragebaits her as well.
 ##### [LMC Saga Numero 4](Chapter4)
-Lieand confronts the Council about the strange door. Cheem reveals that he is also aware of the door. Doctor joins the castle
+Lieand confronts the Council about the strange door. Cheem reveals that he is also aware of the door. Doctor joins the castle.
 ##### [LMC Saga Numero 5](Chapter5)
 Monkey C returns and almost instigates a fight. Royal Pookie joins the castle. Lieand and CodeBlueJay listen to music with Flavibot. Krono reveals that Doctor and Royal Pookie can see the strange door that the other members cannot.
 ##### [LMC Saga Numero 6](Chapter6)
